@@ -1,0 +1,13 @@
+.title-row p,
+.panel p,
+.upcoming-card small { color: #526b8c; }
+
+.schedule-table { width: 100%; border-spacing: 0; }
+.schedule-table th,
+.schedule-table td { text-align: left; padding: 15px 11px; border-top: 1px solid #e1e7ef; font-size: 14px; }
+.schedule-table thead th { border-top: 0; color: #50647f; font-size: 12px; font-weight: 750; text-transform: uppercase; letter-spacing: .3px; }
+
+@media (max-width: 720px) {
+  .schedule-table th,
+  .schedule-table td { font-size: 12px; padding: 13px 8px; }
+}
